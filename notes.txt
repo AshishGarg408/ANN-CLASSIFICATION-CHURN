@@ -1,0 +1,4 @@
+1-> Set the environment conda create -p venv python==3.11 -y
+2-> conda activate venv/
+3-> pip install requirements.txt
+4-> pip install ipykernel
